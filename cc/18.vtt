@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:00.570 --> 00:00:03.950
+The river is coming into view. Who starts
+the exposure?
+
+00:00:05.255 --> 00:00:07.973
+Sofia writes the payload software. The bus
+handles
+
+00:00:07.973 --> 00:00:10.745
+the spacecraft, while her code runs the
+instrument.
+
+00:00:11.570 --> 00:00:14.505
+Before launch, a simulator sends the
+software a
+
+00:00:14.505 --> 00:00:17.685
+practice request. Bolt watches the
+sequence unfold.
+
+00:00:19.570 --> 00:00:21.909
+In orbit, the payload receives a start
+
+00:00:21.909 --> 00:00:24.488
+time and the settings for the river image.
+
+00:00:27.570 --> 00:00:30.383
+The software checks the detector
+temperature,
+
+00:00:30.383 --> 00:00:34.357
+confirms the instrument is ready, and
+starts reading the pixels.
+
+00:00:35.570 --> 00:00:38.404
+It groups the readings into an image and
+adds a
+
+00:00:38.404 --> 00:00:41.179
+time stamp so analysts know when it was
+taken.
+
+00:00:43.570 --> 00:00:46.830
+In a test, Bolt supplies an old
+temperature reading.
+
+00:00:46.830 --> 00:00:50.889
+The software pauses, gets a fresh
+measurement, then checks again.
+
+00:00:53.570 --> 00:00:56.392
+The image arrives. Payload software
+engineers
+
+00:00:56.392 --> 00:00:59.398
+turn a mission request into usable science
+data.

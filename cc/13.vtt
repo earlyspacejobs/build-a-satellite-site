@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00:00.570 --> 00:00:03.680
+We're above Block Valley. Why is the
+bridge missing?
+
+00:00:05.250 --> 00:00:07.663
+The planners want a picture of the bridge.
+
+00:00:07.663 --> 00:00:10.750
+Marcus sends the observation request to
+the satellite.
+
+00:00:11.570 --> 00:00:14.930
+The bus turns the whole spacecraft toward
+the valley.
+
+00:00:14.930 --> 00:00:17.731
+Our instrument can also adjust its own
+view.
+
+00:00:19.570 --> 00:00:23.176
+Through the interface, the payload
+receives the requested
+
+00:00:23.176 --> 00:00:26.160
+viewing direction and the time for the
+picture.
+
+00:00:27.570 --> 00:00:30.333
+A small moving platform adjusts the
+camera.
+
+00:00:30.333 --> 00:00:33.661
+Now the river slides toward the middle of
+the frame.
+
+00:00:35.570 --> 00:00:38.833
+A sensor reports the platform angle. The
+controller
+
+00:00:38.833 --> 00:00:42.096
+compares that measurement with the
+requested angle.
+
+00:00:43.570 --> 00:00:47.275
+The motion settles. The instrument reports
+that it's ready,
+
+00:00:47.275 --> 00:00:50.857
+and the camera captures the bridge at the
+scheduled time.
+
+00:00:53.454 --> 00:00:56.531
+Controls engineers bring the camera, its
+sensors,
+
+00:00:56.531 --> 00:00:59.546
+and the spacecraft together for one steady
+view.
