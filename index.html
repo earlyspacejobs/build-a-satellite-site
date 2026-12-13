@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build a Satellite · Episode library</title><link rel="stylesheet" href="style.css"><link rel="preload" as="image" href="hero.png"><script defer src="catalog.js"></script><script defer src="youtube.js"></script><script defer src="app.js"></script></head><body>
+<header><button class="logo" data-page="browse"><svg viewBox="0 0 42 42" width="40" height="40" aria-hidden="true"><g transform="rotate(-36 21 21)" fill="#59dcff"><path d="M1 15h11v12H1zM30 15h11v12H30zM12 20h18v2H12z"/><path d="M15 14h12v14H15zM15 10a6 5 0 0 0 12 0zM20 27v5h2v-5z" fill="white"/><path stroke="#08131f" d="M6 15v12M35 15v12M1 21h11M30 21h11"/></g><path d="M31 4l1.6 4.4L37 10l-4.4 1.5L31 16l-1.6-4.5L25 10l4.4-1.6z" fill="#59dcff"/></svg>Build a Satellite</button>
+<nav><button data-page="browse" class="active">Browse</button><button data-page="list">My list</button><button data-page="downloads">YouTube links</button></nav>
+<label class="search"><i data-i="search"></i><input type="search" aria-label="Search episodes, careers or WBS" placeholder="Search episodes or WBS"></label></header>
+<main>
+<section id="hero"><div class="copy"><div class="eyebrow"><i data-i="star"></i> Featured episode</div>
+<h1>Reading the Stars</h1><div class="meta">Season 3 <em></em> Episode 56 <em></em> 1 min</div>
+<p>How does a satellite know which way it’s facing? See how a star tracker uses patterns in the night sky to find its orientation.</p>
+<div class="row"><button class="primary" data-play="56"><i data-i="play"></i>View episode</button><button data-save="56"></button></div></div></section>
+<section id="library"><div class="top"><div class="heading"><h2>Episode library</h2><span id="count" aria-live="polite"></span></div><div class="views"><button data-mode="grid" aria-label="Grid view"><i data-i="grid"></i></button><button data-mode="rows" aria-label="List view"><i data-i="rows"></i></button></div></div>
+<div class="filters"><div class="tabs"><button data-season="0">All episodes</button><button data-season="3">Season 3 <span>· Satellite Bus</span></button><button data-season="4">Season 4 <span>· Satellite Payload</span></button></div><label class="drop"><i data-i="filter"></i><select aria-label="Filter by subsystem"></select><i data-i="down"></i></label></div>
+<div id="results"></div></section><section id="downloads" hidden></section></main>
+<footer>Build a Satellite &nbsp; / &nbsp; Space Job Finder <span>MIL-STD-881F · Appendix F</span></footer>
+<dialog><div class="bar"><span id="which"></span><button id="close" aria-label="Close player"><i data-i="close"></i></button></div><div id="player"></div><div id="info"></div></dialog>
+</body></html>
