@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.981 --> 00:00:03.151
+How the Camera Reports Its Status
+
+2
+00:00:05.238 --> 00:00:08.696
+A request to take a picture is only half
+the conversation.
+
+3
+00:00:10.783 --> 00:00:14.521
+The command and telemetry unit carries
+requests toward
+
+4
+00:00:14.521 --> 00:00:18.055
+the camera and status reports back to the
+computer.
+
+5
+00:00:20.142 --> 00:00:22.910
+Receiving a message and finishing the
+requested
+
+6
+00:00:22.910 --> 00:00:25.677
+action are separate events with separate
+times.
+
+7
+00:00:27.764 --> 00:00:30.827
+Bolt marks the request, the start of
+exposure
+
+8
+00:00:30.827 --> 00:00:34.023
+and the completion report on a common
+timeline.
+
+9
+00:00:36.110 --> 00:00:40.539
+The classroom receives a file labeled with
+the actual observation time,
+
+10
+00:00:40.539 --> 00:00:43.183
+even if the transmission comes much later.
+
+11
+00:00:45.270 --> 00:00:48.589
+Alex checks whether a missing status
+report means
+
+12
+00:00:48.589 --> 00:00:51.775
+an unfinished task or simply a delayed
+message.
+
+13
+00:00:53.862 --> 00:00:57.256
+That decision is part of the job for a
+controls engineer.
+
+14
+00:00:57.256 --> 00:00:58.894
+What would you check first?

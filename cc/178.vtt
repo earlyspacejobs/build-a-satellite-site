@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:00.930 --> 00:00:03.235
+How One Pixel Becomes a River Map
+
+2
+00:00:05.213 --> 00:00:09.390
+A single pixel can tell us something about
+a tiny patch of land.
+
+3
+00:00:11.369 --> 00:00:14.204
+At the focal plane, an array of light
+sensitive
+
+4
+00:00:14.204 --> 00:00:17.276
+elements receives an image formed by the
+telescope.
+
+5
+00:00:19.254 --> 00:00:22.384
+Each element collects a signal during the
+exposure.
+
+6
+00:00:22.384 --> 00:00:26.175
+Its location tells us which part of the
+picture it represents.
+
+7
+00:00:28.153 --> 00:00:30.584
+Watch the readout sweep across the grid.
+
+8
+00:00:30.584 --> 00:00:34.614
+The electronics turn those measurements
+into a sequence of numbers.
+
+9
+00:00:36.593 --> 00:00:39.600
+Put the numbers back in their original
+positions
+
+10
+00:00:39.600 --> 00:00:42.423
+and the shape of the river appears on
+screen.
+
+11
+00:00:44.401 --> 00:00:48.416
+A shoreline pixel may contain both water
+and land.
+
+12
+00:00:48.416 --> 00:00:52.115
+The class marks mixed areas for a closer
+look.
+
+13
+00:00:54.093 --> 00:00:56.433
+A career as a remote sensing scientist
+
+14
+00:00:56.433 --> 00:00:58.952
+brings these choices into the laboratory.

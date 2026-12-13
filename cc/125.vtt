@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:01.110 --> 00:00:03.282
+Which Instrument Gets Power First?
+
+2
+00:00:05.643 --> 00:00:09.360
+The flight plan calls for a picture
+followed by a radio message.
+
+3
+00:00:11.721 --> 00:00:14.608
+A distribution unit routes power from a
+shared
+
+4
+00:00:14.608 --> 00:00:17.496
+input to separate branches inside the
+payload.
+
+5
+00:00:19.857 --> 00:00:22.902
+Switching one branch can bring a detector
+online
+
+6
+00:00:22.902 --> 00:00:25.699
+while another instrument remains in
+standby.
+
+7
+00:00:28.060 --> 00:00:31.990
+Bolt highlights the active paths. First
+the detector
+
+8
+00:00:31.990 --> 00:00:35.623
+collects an image, then the processor
+stores it.
+
+9
+00:00:37.984 --> 00:00:40.469
+After the picture is safe in memory the
+radio
+
+10
+00:00:40.469 --> 00:00:42.955
+can take its turn sending data to the
+school.
+
+11
+00:00:45.315 --> 00:00:48.716
+Jordan compares the actual branch readings
+with the
+
+12
+00:00:48.716 --> 00:00:51.920
+command history to verify the expected
+sequence.
+
+13
+00:00:54.281 --> 00:00:58.749
+This is one challenge you could take on as
+a power electronics engineer.

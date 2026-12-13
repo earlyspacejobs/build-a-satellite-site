@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.649 --> 00:00:03.840
+Classifying a New Signal Processing
+Experiment
+
+2
+00:00:05.221 --> 00:00:07.677
+A research team wants to try a new way
+
+3
+00:00:07.677 --> 00:00:10.132
+to process several classroom channels.
+
+4
+00:00:11.514 --> 00:00:14.937
+The prototype reorganizes incoming streams
+in software
+
+5
+00:00:14.937 --> 00:00:18.485
+before handing them back to the
+communications hardware.
+
+6
+00:00:19.866 --> 00:00:23.359
+A new implementation can still perform a
+familiar function,
+
+7
+00:00:23.359 --> 00:00:26.212
+such as separating messages that share one
+link.
+
+8
+00:00:27.593 --> 00:00:31.215
+Bolt compares the input and output of the
+experiment
+
+9
+00:00:31.215 --> 00:00:34.222
+with those of an existing signal
+processor.
+
+10
+00:00:35.603 --> 00:00:38.957
+The schools receive the same lesson while
+the team
+
+11
+00:00:38.957 --> 00:00:42.706
+measures how much processing time the new
+approach uses.
+
+12
+00:00:44.087 --> 00:00:48.290
+The lead reviews existing entries for
+multiplexing and digital
+
+13
+00:00:48.290 --> 00:00:52.693
+hardware before documenting any work that
+is genuinely different.
+
+14
+00:00:54.075 --> 00:00:57.495
+That decision is part of the job for an R
+F engineer.
+
+15
+00:00:57.495 --> 00:00:59.268
+What would you check first?

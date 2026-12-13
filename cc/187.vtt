@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.901 --> 00:00:03.220
+How Sensor Code Marks a Bad Pixel
+
+2
+00:00:05.137 --> 00:00:09.348
+One bright point stays in the same pixel
+as the landscape moves.
+
+3
+00:00:11.265 --> 00:00:14.233
+Software running with the sensor can
+attach a quality
+
+4
+00:00:14.233 --> 00:00:17.091
+flag to a measurement that needs special
+attention.
+
+5
+00:00:19.008 --> 00:00:22.261
+A calibration record identifies locations
+that
+
+6
+00:00:22.261 --> 00:00:25.722
+respond unusually to known dark or bright
+scenes.
+
+7
+00:00:27.639 --> 00:00:30.913
+Bolt follows the flagged value through
+processing.
+
+8
+00:00:30.913 --> 00:00:35.535
+The original reading stays available
+alongside the quality information.
+
+9
+00:00:37.452 --> 00:00:39.637
+The map software can treat that pixel
+
+10
+00:00:39.637 --> 00:00:42.341
+cautiously when drawing the edge of the
+river.
+
+11
+00:00:44.258 --> 00:00:47.676
+Sofia tests a real bright feature as well
+as a faulty
+
+12
+00:00:47.676 --> 00:00:51.094
+pixel to make sure the program keeps the
+distinction.
+
+13
+00:00:53.011 --> 00:00:55.965
+That decision is part of the job for a
+sensor
+
+14
+00:00:55.965 --> 00:00:58.984
+software engineer. What would you check
+first?

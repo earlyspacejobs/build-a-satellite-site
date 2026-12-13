@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.856 --> 00:00:02.716
+What Happens When the Camera Wakes Up?
+
+2
+00:00:04.536 --> 00:00:08.524
+Jordan records a current trace during the
+first camera startup.
+
+3
+00:00:10.344 --> 00:00:13.883
+Several devices inside the camera begin
+working together
+
+4
+00:00:13.883 --> 00:00:17.173
+when the instrument changes from standby
+to imaging.
+
+5
+00:00:18.994 --> 00:00:22.079
+A meter showing an average can miss a
+brief change
+
+6
+00:00:22.079 --> 00:00:24.982
+in the voltage supplied to a sensitive
+circuit.
+
+7
+00:00:26.803 --> 00:00:29.965
+Bolt places the voltage trace next to the
+camera
+
+8
+00:00:29.965 --> 00:00:33.450
+clock and compares the first seconds of
+both records.
+
+9
+00:00:35.271 --> 00:00:37.472
+The class needs a complete frame,
+
+10
+00:00:37.472 --> 00:00:40.967
+including the first rows that show the far
+riverbank.
+
+11
+00:00:42.787 --> 00:00:46.380
+The integration team checks the first
+recorded image
+
+12
+00:00:46.380 --> 00:00:50.040
+as well as the power readings during
+repeated starts.
+
+13
+00:00:51.861 --> 00:00:55.213
+Working as an integration and test
+engineer means
+
+14
+00:00:55.213 --> 00:00:59.035
+connecting results like these to what the
+mission needs.

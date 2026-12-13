@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.930 --> 00:00:03.343
+Turning Music Into Radio Symbols
+
+2
+00:00:05.322 --> 00:00:08.859
+A musical note and a radio carrier are
+very different waves.
+
+3
+00:00:10.838 --> 00:00:13.752
+The sound is sampled and represented by
+numbers
+
+4
+00:00:13.752 --> 00:00:16.483
+before a modem prepares it for
+transmission.
+
+5
+00:00:18.462 --> 00:00:22.752
+A modulator varies a property of a carrier
+to represent symbols.
+
+6
+00:00:22.752 --> 00:00:25.789
+A demodulator estimates the received
+symbols.
+
+7
+00:00:27.768 --> 00:00:31.662
+Bolt compares two shifted waves and uses
+their different
+
+8
+00:00:31.662 --> 00:00:35.419
+positions as an example of two possible
+symbol values.
+
+9
+00:00:37.398 --> 00:00:40.313
+The receiver rebuilds the numbers and a
+speaker
+
+10
+00:00:40.313 --> 00:00:43.411
+turns those samples back into sound for
+the class.
+
+11
+00:00:45.389 --> 00:00:48.801
+The team compares the original and
+recovered samples
+
+12
+00:00:48.801 --> 00:00:52.147
+to check whether the quiet parts survived
+the trip.
+
+13
+00:00:54.126 --> 00:00:58.951
+If you like questions like this, explore
+the work of an R F engineer.

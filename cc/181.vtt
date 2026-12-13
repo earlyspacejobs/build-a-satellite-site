@@ -1,0 +1,71 @@
+WEBVTT
+
+1
+00:00:00.915 --> 00:00:03.882
+Why Two Pixels Disagree Under the Same
+Light
+
+2
+00:00:05.829 --> 00:00:09.875
+A perfectly uniform scene looks slightly
+striped on the first image.
+
+3
+00:00:11.822 --> 00:00:14.492
+The calibration team compares each pixel
+with
+
+4
+00:00:14.492 --> 00:00:17.219
+its neighbors under known lighting
+conditions.
+
+5
+00:00:19.166 --> 00:00:22.709
+A dark measurement reveals an offset. A
+bright reference
+
+6
+00:00:22.709 --> 00:00:26.189
+helps measure how strongly the pixel
+responds to light.
+
+7
+00:00:28.136 --> 00:00:31.570
+Bolt compares the raw readings and uses
+the reference
+
+8
+00:00:31.570 --> 00:00:34.623
+measurements to bring them onto a common
+scale.
+
+9
+00:00:36.570 --> 00:00:39.967
+After calibration the class can follow the
+riverbank
+
+10
+00:00:39.967 --> 00:00:43.044
+without mistaking a detector stripe for a
+path.
+
+11
+00:00:44.991 --> 00:00:47.801
+The team checks a different brightness
+level to see
+
+12
+00:00:47.801 --> 00:00:50.989
+whether the corrections work between the
+reference points.
+
+13
+00:00:52.936 --> 00:00:55.919
+That decision is part of the job for a
+remote
+
+14
+00:00:55.919 --> 00:00:58.968
+sensing scientist. What would you check
+first?

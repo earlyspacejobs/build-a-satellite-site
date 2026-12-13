@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:00.976 --> 00:00:03.407
+Which Parts of the Signal Should Pass?
+
+2
+00:00:05.483 --> 00:00:08.584
+What should happen to a signal before a
+computer measures it?
+
+3
+00:00:10.661 --> 00:00:14.007
+A signal conditioner prepares an
+electrical input for a
+
+4
+00:00:14.007 --> 00:00:17.353
+following stage that accepts a limited
+range of values.
+
+5
+00:00:19.429 --> 00:00:22.762
+Adjusting the level uses the available
+range.
+
+6
+00:00:22.762 --> 00:00:28.194
+Filtering can reduce unwanted variation
+outside the useful frequency band.
+
+7
+00:00:30.271 --> 00:00:33.529
+Bolt compares a quickly varying trace with
+a smoother
+
+8
+00:00:33.529 --> 00:00:36.486
+one and looks for details that have
+disappeared.
+
+9
+00:00:38.562 --> 00:00:41.612
+During a broadcast the useful part of a
+signal
+
+10
+00:00:41.612 --> 00:00:44.338
+must survive the entire processing chain.
+
+11
+00:00:46.414 --> 00:00:49.074
+The team checks against a known reference.
+
+12
+00:00:49.074 --> 00:00:53.527
+A smoother result can still be wrong if
+useful information was removed.
+
+13
+00:00:55.603 --> 00:00:58.900
+This is one challenge you could take on as
+an R F engineer.

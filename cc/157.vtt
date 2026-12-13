@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.979 --> 00:00:03.834
+Sharing One Link Between Many Classes
+
+2
+00:00:05.917 --> 00:00:09.392
+Three classrooms are sending separate
+lessons at the same time.
+
+3
+00:00:11.475 --> 00:00:14.121
+A multiplexer brings several streams
+together
+
+4
+00:00:14.121 --> 00:00:16.594
+so they can share a communication channel.
+
+5
+00:00:18.677 --> 00:00:22.760
+One approach assigns different time slots
+to different streams.
+
+6
+00:00:22.760 --> 00:00:26.014
+The receiving equipment follows the same
+schedule.
+
+7
+00:00:28.097 --> 00:00:31.051
+Bolt interleaves three sets of colored
+data blocks
+
+8
+00:00:31.051 --> 00:00:34.063
+and sorts them into separate groups at the
+far end.
+
+9
+00:00:36.146 --> 00:00:39.577
+The language lesson reaches one school
+while a science
+
+10
+00:00:39.577 --> 00:00:43.194
+demonstration reaches another over the
+shared connection.
+
+11
+00:00:45.278 --> 00:00:48.156
+The team checks what happens when one
+stream
+
+12
+00:00:48.156 --> 00:00:51.226
+pauses and the others continue to produce
+data.
+
+13
+00:00:53.309 --> 00:00:56.988
+That decision is part of the job for an R
+F engineer.
+
+14
+00:00:56.988 --> 00:00:58.896
+What would you check first?

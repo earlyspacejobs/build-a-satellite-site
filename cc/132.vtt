@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:01.111 --> 00:00:03.427
+Who Processes the Next Image Request?
+
+2
+00:00:05.792 --> 00:00:09.435
+A single observation request starts
+several different jobs.
+
+3
+00:00:11.799 --> 00:00:16.082
+A payload processor reads the observation
+plan and checks the time,
+
+4
+00:00:16.082 --> 00:00:18.602
+instrument state and available storage.
+
+5
+00:00:20.966 --> 00:00:24.641
+The computer coordinates events that
+depend on one another.
+
+6
+00:00:24.641 --> 00:00:28.256
+The detector needs to be ready before the
+exposure starts.
+
+7
+00:00:30.620 --> 00:00:33.560
+Bolt follows one request through the queue
+while
+
+8
+00:00:33.560 --> 00:00:36.561
+the recorder finishes storing the previous
+image.
+
+9
+00:00:38.925 --> 00:00:41.129
+The next frame arrives just as the river
+
+10
+00:00:41.129 --> 00:00:43.657
+crossing moves through the center of the
+view.
+
+11
+00:00:46.021 --> 00:00:49.161
+The team repeats the busiest part of the
+schedule with
+
+12
+00:00:49.161 --> 00:00:52.302
+several instruments requesting computer
+time together.
+
+13
+00:00:54.666 --> 00:00:58.747
+If you like questions like this, explore
+the work of a controls engineer.

@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.805 --> 00:00:02.800
+Rehearsing a Missed Observation
+
+2
+00:00:04.512 --> 00:00:08.930
+A cloud covers the bridge at the exact
+moment of the planned exposure.
+
+3
+00:00:10.642 --> 00:00:16.135
+In this rehearsal the simulated instrument
+reports that the observation was skipped.
+
+4
+00:00:16.135 --> 00:00:19.172
+The flight software receives a status
+message.
+
+5
+00:00:20.884 --> 00:00:24.229
+The planner needs to distinguish a missed
+observation from
+
+6
+00:00:24.229 --> 00:00:27.405
+a picture that was taken but has not yet
+reached Earth.
+
+7
+00:00:29.117 --> 00:00:32.400
+Bolt compares the event history with the
+recorder
+
+8
+00:00:32.400 --> 00:00:35.881
+inventory and finds no image for the
+requested time.
+
+9
+00:00:37.593 --> 00:00:40.966
+The classroom receives a status update,
+and the science
+
+10
+00:00:40.966 --> 00:00:44.459
+team considers the next opportunity to
+observe the river.
+
+11
+00:00:46.171 --> 00:00:49.719
+Sofia repeats the rehearsal with a delayed
+file to
+
+12
+00:00:49.719 --> 00:00:53.337
+confirm that both cases produce the
+correct report.
+
+13
+00:00:55.049 --> 00:00:57.150
+This is one challenge you could take on
+
+14
+00:00:57.150 --> 00:00:59.093
+as an integration and test engineer.

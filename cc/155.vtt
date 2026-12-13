@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:01.227 --> 00:00:03.743
+How a Satellite Relays a School Concert
+
+2
+00:00:06.354 --> 00:00:09.493
+The concert starts at a microphone on the
+valley stage.
+
+3
+00:00:12.104 --> 00:00:14.481
+A ground station sends the program to a
+
+4
+00:00:14.481 --> 00:00:16.857
+receiver on the communications payload.
+
+5
+00:00:19.468 --> 00:00:22.923
+A transceiver combines transmission and
+reception.
+
+6
+00:00:22.923 --> 00:00:27.869
+A transponder responds to a received
+signal with a related transmission.
+
+7
+00:00:30.480 --> 00:00:33.229
+Follow the program through a relay that
+moves the
+
+8
+00:00:33.229 --> 00:00:35.977
+received signal into a different frequency
+range.
+
+9
+00:00:38.588 --> 00:00:41.467
+The downlink carries the concert to a
+distant
+
+10
+00:00:41.467 --> 00:00:44.533
+station that delivers it to the mountain
+school.
+
+11
+00:00:47.144 --> 00:00:50.212
+Bolt checks the time from the first note
+on stage
+
+12
+00:00:50.212 --> 00:00:53.035
+to the sound reaching the classroom
+speakers.
+
+13
+00:00:55.645 --> 00:00:58.616
+This is one challenge you could take on as
+an R F engineer.

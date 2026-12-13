@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:01.084 --> 00:00:03.481
+Why a Detector Needs a Steady Voltage
+
+2
+00:00:05.787 --> 00:00:09.134
+Two parts of the same camera may need
+different voltages.
+
+3
+00:00:11.439 --> 00:00:14.618
+A converter between the spacecraft supply
+and the
+
+4
+00:00:14.618 --> 00:00:17.923
+sensor provides the voltage the
+electronics expect.
+
+5
+00:00:20.229 --> 00:00:22.990
+Regulation keeps that output near its
+target
+
+6
+00:00:22.990 --> 00:00:25.506
+while the input changes during an orbit.
+
+7
+00:00:27.812 --> 00:00:30.579
+Bolt compares a changing input with a
+smaller
+
+8
+00:00:30.579 --> 00:00:33.528
+variation at the output of the regulated
+supply.
+
+9
+00:00:35.833 --> 00:00:38.791
+A stable electrical reference helps
+preserve subtle
+
+10
+00:00:38.791 --> 00:00:41.465
+brightness differences between the two
+fields.
+
+11
+00:00:43.770 --> 00:00:46.719
+The team measures input and output power.
+
+12
+00:00:46.719 --> 00:00:51.633
+Energy lost during conversion contributes
+to the payload heat budget.
+
+13
+00:00:53.939 --> 00:00:55.863
+If you like questions like this,
+
+14
+00:00:55.863 --> 00:00:58.778
+explore the work of a power electronics
+engineer.

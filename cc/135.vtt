@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:01.053 --> 00:00:03.131
+How Far Off Center Is the Bridge?
+
+2
+00:00:05.373 --> 00:00:09.923
+A reference mark lands three pixels to the
+left. What does that mean?
+
+3
+00:00:12.164 --> 00:00:14.987
+A pointing sensor measures the location of
+a
+
+4
+00:00:14.987 --> 00:00:18.060
+known feature relative to the instrument
+center.
+
+5
+00:00:20.302 --> 00:00:23.179
+Calibration connects a displacement on the
+sensor
+
+6
+00:00:23.179 --> 00:00:26.230
+with an angular difference in the viewing
+direction.
+
+7
+00:00:28.471 --> 00:00:31.384
+Bolt compares the measured position of the
+bridge
+
+8
+00:00:31.384 --> 00:00:34.413
+with the center of the grid and reports
+the offset.
+
+9
+00:00:36.654 --> 00:00:39.434
+The payload team can see how far the
+current
+
+10
+00:00:39.434 --> 00:00:42.214
+view lies from the requested river
+crossing.
+
+11
+00:00:44.455 --> 00:00:47.997
+The reference feature itself must be well
+located.
+
+12
+00:00:47.997 --> 00:00:52.234
+A moving cloud makes a poor substitute for
+a fixed landmark.
+
+13
+00:00:54.475 --> 00:00:58.812
+What would you measure next? That’s a
+question for a controls engineer.

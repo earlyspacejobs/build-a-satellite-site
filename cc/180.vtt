@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.932 --> 00:00:03.196
+Turning Tiny Charges Into Numbers
+
+2
+00:00:05.179 --> 00:00:09.690
+A detector produces a tiny electrical
+signal. A computer needs a number.
+
+3
+00:00:11.673 --> 00:00:14.280
+Sensor electronics sit close to the
+detector
+
+4
+00:00:14.280 --> 00:00:16.655
+and collect its output in a known order.
+
+5
+00:00:18.638 --> 00:00:22.972
+The readout circuit converts the
+accumulated charge into a voltage.
+
+6
+00:00:22.972 --> 00:00:26.732
+A digital converter represents that
+voltage with a number.
+
+7
+00:00:28.715 --> 00:00:32.032
+Bolt traces a single sample through the
+electronics
+
+8
+00:00:32.032 --> 00:00:35.158
+and stores the result beside its pixel
+location.
+
+9
+00:00:37.141 --> 00:00:39.943
+The numbers become brightness values that
+reveal
+
+10
+00:00:39.943 --> 00:00:42.916
+the river against its banks on a classroom
+display.
+
+11
+00:00:44.899 --> 00:00:48.564
+A signal above the available range can
+lose detail.
+
+12
+00:00:48.564 --> 00:00:52.228
+The team compares dark and bright
+reference scenes.
+
+13
+00:00:54.211 --> 00:00:56.141
+If you like questions like this,
+
+14
+00:00:56.141 --> 00:00:58.949
+explore the work of a remote sensing
+scientist.

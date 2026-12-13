@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:01.048 --> 00:00:02.998
+Did the Camera Turn at the Right Time?
+
+2
+00:00:05.227 --> 00:00:07.506
+Timing can matter as much as direction.
+
+3
+00:00:09.735 --> 00:00:12.704
+The integration bench connects a simulated
+flight
+
+4
+00:00:12.704 --> 00:00:15.555
+path with the controller that moves the
+camera.
+
+5
+00:00:17.784 --> 00:00:21.116
+The requested position, the measured
+position and
+
+6
+00:00:21.116 --> 00:00:24.581
+the exposure time must all refer to the
+same clock.
+
+7
+00:00:26.810 --> 00:00:30.340
+Bolt plots the moment the platform reaches
+its destination
+
+8
+00:00:30.340 --> 00:00:33.571
+beside the moment the camera begins taking
+a picture.
+
+9
+00:00:35.800 --> 00:00:38.377
+An early exposure could show the field
+next
+
+10
+00:00:38.377 --> 00:00:41.071
+to the bridge instead of the crossing
+itself.
+
+11
+00:00:43.300 --> 00:00:47.285
+Alex replays the pass and verifies that
+the recorded time
+
+12
+00:00:47.285 --> 00:00:50.927
+belongs to the exposure, not the later
+transmission.
+
+13
+00:00:53.155 --> 00:00:56.085
+A career as an integration and test
+engineer
+
+14
+00:00:56.085 --> 00:00:58.819
+brings these choices into the laboratory.

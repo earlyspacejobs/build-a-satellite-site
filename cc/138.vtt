@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:00.925 --> 00:00:02.919
+Where Pictures Wait for a Downlink
+
+2
+00:00:04.888 --> 00:00:09.003
+The picture is ready but the receiving
+station is beyond the horizon.
+
+3
+00:00:10.972 --> 00:00:15.333
+A payload recorder holds each observation
+together with its time,
+
+4
+00:00:15.333 --> 00:00:17.910
+instrument settings and file identity.
+
+5
+00:00:19.878 --> 00:00:23.257
+Interfaces carry the data from the
+detector to memory
+
+6
+00:00:23.257 --> 00:00:26.449
+and later from memory to the communication
+system.
+
+7
+00:00:28.417 --> 00:00:32.436
+Bolt tracks incoming frames and completed
+deliveries.
+
+8
+00:00:32.436 --> 00:00:35.934
+The queue grows during gaps in ground
+contact.
+
+9
+00:00:37.903 --> 00:00:40.733
+The school receives the upstream
+photograph and
+
+10
+00:00:40.733 --> 00:00:43.680
+the bridge view in the correct observation
+order.
+
+11
+00:00:45.649 --> 00:00:49.250
+Alex compares the largest expected queue
+with available
+
+12
+00:00:49.250 --> 00:00:52.400
+space during the longest break between
+contacts.
+
+13
+00:00:54.369 --> 00:00:58.957
+If you like questions like this, explore
+the work of a controls engineer.
