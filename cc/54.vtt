@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.962 --> 00:00:03.558
+How do you test a turn without leaving
+Earth?
+
+2
+00:00:05.604 --> 00:00:08.862
+Bolt brings that question to Alex in the
+pointing lab.
+
+3
+00:00:10.908 --> 00:00:13.238
+The lab connects flight electronics to a
+
+4
+00:00:13.238 --> 00:00:15.510
+computer model of the moving satellite.
+
+5
+00:00:17.557 --> 00:00:20.703
+A simulated sky changes as the model
+turns.
+
+6
+00:00:20.703 --> 00:00:25.350
+The real controller calculates a response
+to that changing view.
+
+7
+00:00:27.397 --> 00:00:31.077
+Bolt requests a new direction and plots
+how far the
+
+8
+00:00:31.077 --> 00:00:34.545
+simulated camera swings past the intended
+angle.
+
+9
+00:00:36.592 --> 00:00:39.421
+The river picture must wait until the
+motion
+
+10
+00:00:39.421 --> 00:00:42.249
+settles enough to avoid blurring the
+bridge.
+
+11
+00:00:44.296 --> 00:00:47.622
+Alex compares the simulated response with
+measurements
+
+12
+00:00:47.622 --> 00:00:50.647
+from a physical test platform to check the
+model.
+
+13
+00:00:52.693 --> 00:00:56.003
+Curious about this work? A controls test
+engineer
+
+14
+00:00:56.003 --> 00:00:58.915
+connects these measurements to the
+mission.

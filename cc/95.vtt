@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:00.658 --> 00:00:04.283
+Where does a satellite keep pictures when
+nobody can hear it?
+
+2
+00:00:05.684 --> 00:00:10.548
+In Block Valley, Marcus has a new puzzle
+for the communications team.
+
+3
+00:00:11.949 --> 00:00:15.272
+An onboard recorder holds data between
+observations
+
+4
+00:00:15.272 --> 00:00:18.340
+and the next opportunity to contact the
+ground.
+
+5
+00:00:19.740 --> 00:00:24.224
+Interfaces move data between instruments,
+memory and the radio.
+
+6
+00:00:24.224 --> 00:00:27.726
+Each file needs an identity and
+observation time.
+
+7
+00:00:29.126 --> 00:00:32.281
+Bolt adds one image to the queue on every
+pass
+
+8
+00:00:32.281 --> 00:00:35.637
+and removes files as their delivery is
+confirmed.
+
+9
+00:00:37.037 --> 00:00:40.721
+The valley receives yesterday's upstream
+picture alongside
+
+10
+00:00:40.721 --> 00:00:44.093
+today's bridge image, each labeled with
+its own time.
+
+11
+00:00:45.494 --> 00:00:48.858
+The team compares incoming data volume
+with available
+
+12
+00:00:48.858 --> 00:00:52.347
+storage during the longest gap in the
+contact schedule.
+
+13
+00:00:53.748 --> 00:00:57.461
+That’s the kind of question a data systems
+engineer works on.
+
+14
+00:00:57.461 --> 00:00:59.258
+What would you measure first?

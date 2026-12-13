@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:00.770 --> 00:00:04.958
+Can a satellite use signals from other
+satellites to find itself?
+
+2
+00:00:06.596 --> 00:00:10.505
+In Block Valley, Alex has a new puzzle for
+the pointing team.
+
+3
+00:00:12.144 --> 00:00:15.296
+A receiver on the bus listens for timing
+signals
+
+4
+00:00:15.296 --> 00:00:18.190
+from navigation satellites in higher
+orbits.
+
+5
+00:00:19.829 --> 00:00:23.891
+Each signal carries a transmission time
+and information about
+
+6
+00:00:23.891 --> 00:00:27.757
+the sender's orbit. Travel time gives a
+distance estimate.
+
+7
+00:00:29.396 --> 00:00:32.465
+With enough independent measurements the
+receiver solves
+
+8
+00:00:32.465 --> 00:00:35.534
+for three position coordinates and its own
+clock offset.
+
+9
+00:00:37.172 --> 00:00:39.955
+Now each river image has a better time and
+
+10
+00:00:39.955 --> 00:00:42.543
+position record for the mapmaking team.
+
+11
+00:00:44.182 --> 00:00:46.818
+Bolt asks which way the camera faced.
+
+12
+00:00:46.818 --> 00:00:51.536
+A single position measurement cannot
+answer that separate question.
+
+13
+00:00:53.175 --> 00:00:57.146
+That’s the kind of question a navigation
+engineer works on.
+
+14
+00:00:57.146 --> 00:00:59.132
+What would you measure first?

@@ -1,0 +1,71 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.702
+Who decides which measurement belongs in
+the next report?
+
+2
+00:00:04.979 --> 00:00:08.823
+Bolt brings that question to Marcus in the
+communications lab.
+
+3
+00:00:10.099 --> 00:00:13.572
+A bus processor collects digital readings
+from multiple
+
+4
+00:00:13.572 --> 00:00:17.540
+subsystems and organizes them for the
+communications equipment.
+
+5
+00:00:18.816 --> 00:00:23.245
+Each task takes time. The processor
+schedules work so regular
+
+6
+00:00:23.245 --> 00:00:27.101
+health measurements can continue during
+busy periods.
+
+7
+00:00:28.378 --> 00:00:31.913
+Bolt sorts temperature, power and clock
+readings
+
+8
+00:00:31.913 --> 00:00:35.736
+into labeled groups with a timestamp for
+each group.
+
+9
+00:00:37.012 --> 00:00:40.729
+Above the valley, the radio sends a
+compact summary while
+
+10
+00:00:40.729 --> 00:00:44.381
+detailed measurements remain available for
+later review.
+
+11
+00:00:45.657 --> 00:00:48.863
+Marcus checks the busiest simulated minute
+to see
+
+12
+00:00:48.863 --> 00:00:52.388
+whether every scheduled sample gets
+processed on time.
+
+13
+00:00:53.665 --> 00:00:56.526
+Curious about this work? A computer
+engineer
+
+14
+00:00:56.526 --> 00:00:59.323
+connects these measurements to the
+mission.

@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.772 --> 00:00:03.660
+Can you fly tomorrow's orbit before lunch?
+
+2
+00:00:05.303 --> 00:00:08.951
+Bolt brings that question to Sofia in the
+software lab.
+
+3
+00:00:10.593 --> 00:00:13.924
+A software test environment recreates the
+messages that a
+
+4
+00:00:13.924 --> 00:00:17.198
+flight computer expects from the rest of
+the spacecraft.
+
+5
+00:00:18.840 --> 00:00:23.504
+A dynamics model estimates motion, a power
+model follows battery charge,
+
+6
+00:00:23.504 --> 00:00:26.188
+and a clock keeps their updates together.
+
+7
+00:00:27.830 --> 00:00:30.710
+Bolt runs the same virtual eclipse twice.
+
+8
+00:00:30.710 --> 00:00:34.619
+On the second run, the camera takes an
+extra photograph.
+
+9
+00:00:36.261 --> 00:00:39.466
+The class compares the battery history and
+the number
+
+10
+00:00:39.466 --> 00:00:42.374
+of pictures waiting for the next ground
+contact.
+
+11
+00:00:44.017 --> 00:00:48.213
+Sofia checks the simulated readings
+against hardware measurements
+
+12
+00:00:48.213 --> 00:00:51.647
+to see where the virtual spacecraft still
+needs work.
+
+13
+00:00:53.289 --> 00:00:56.305
+Curious about this work? A simulation
+engineer
+
+14
+00:00:56.305 --> 00:00:59.130
+connects these measurements to the
+mission.

@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:01.137 --> 00:00:04.510
+Can you tell how far you turned from how
+fast you spun?
+
+2
+00:00:06.928 --> 00:00:10.331
+On today’s mission, the pointing team
+takes a closer look.
+
+3
+00:00:12.749 --> 00:00:17.251
+A rate gyro reports rotation about an axis
+fixed to the satellite body.
+
+4
+00:00:19.669 --> 00:00:22.722
+For a steady turn, multiply angular speed
+by
+
+5
+00:00:22.722 --> 00:00:25.843
+elapsed time to estimate the change in
+angle.
+
+6
+00:00:28.261 --> 00:00:32.428
+Bolt measures two degrees per second for
+three seconds.
+
+7
+00:00:32.428 --> 00:00:35.032
+The estimated turn is six degrees.
+
+8
+00:00:37.450 --> 00:00:39.894
+The bus uses those quick readings to
+follow
+
+9
+00:00:39.894 --> 00:00:42.227
+the camera during a short change of view.
+
+10
+00:00:44.645 --> 00:00:48.784
+Even a tiny constant offset adds up during
+a long observation.
+
+11
+00:00:48.784 --> 00:00:51.609
+An independent reference helps correct it.
+
+12
+00:00:54.027 --> 00:00:58.718
+This is part of the job for a controls
+engineer. What would you test next?

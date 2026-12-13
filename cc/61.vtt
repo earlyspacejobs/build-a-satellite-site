@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.899 --> 00:00:04.181
+How does the computer follow a turn
+between star pictures?
+
+2
+00:00:06.093 --> 00:00:09.458
+Join Alex and Bolt at the Block Valley
+space center.
+
+3
+00:00:11.370 --> 00:00:14.106
+An inertial measurement unit holds sensors
+on
+
+4
+00:00:14.106 --> 00:00:17.021
+fixed axes inside a housing attached to
+the bus.
+
+5
+00:00:18.933 --> 00:00:22.923
+Gyroscopes measure rotation rates.
+Accelerometers measure
+
+6
+00:00:22.923 --> 00:00:26.569
+specific force along their own sensitive
+directions.
+
+7
+00:00:28.480 --> 00:00:32.400
+The computer combines successive rotation
+measurements to estimate
+
+8
+00:00:32.400 --> 00:00:35.852
+how the spacecraft turned since the last
+star observation.
+
+9
+00:00:37.764 --> 00:00:40.332
+That fast update helps keep track of the
+
+10
+00:00:40.332 --> 00:00:42.650
+camera as the river comes into view.
+
+11
+00:00:44.562 --> 00:00:47.832
+Small measurement offsets build up with
+time.
+
+12
+00:00:47.832 --> 00:00:51.955
+Alex compares the estimate with a fresh
+star observation.
+
+13
+00:00:53.866 --> 00:00:55.865
+If you enjoy puzzles like this,
+
+14
+00:00:55.865 --> 00:00:58.987
+explore the work of an inertial systems
+engineer.

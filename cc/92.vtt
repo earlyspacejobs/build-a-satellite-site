@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.828 --> 00:00:04.364
+What happens if two satellite clocks
+disagree by a second?
+
+2
+00:00:06.126 --> 00:00:09.816
+On today’s mission, the communications
+team takes a closer look.
+
+3
+00:00:11.578 --> 00:00:15.780
+An onboard timing reference supplies a
+regular rhythm to computers,
+
+4
+00:00:15.780 --> 00:00:18.438
+instruments and communication electronics.
+
+5
+00:00:20.199 --> 00:00:23.247
+Frequency tells us how often a cycle
+repeats.
+
+6
+00:00:23.247 --> 00:00:27.422
+Counting those cycles lets the computer
+estimate elapsed time.
+
+7
+00:00:29.183 --> 00:00:32.604
+Bolt compares two clocks that started
+together.
+
+8
+00:00:32.604 --> 00:00:37.022
+A tiny difference in rate becomes a
+visible offset over time.
+
+9
+00:00:38.784 --> 00:00:41.659
+A river photograph needs the correct time
+so the
+
+10
+00:00:41.659 --> 00:00:44.417
+team can pair it with the spacecraft
+position.
+
+11
+00:00:46.179 --> 00:00:49.460
+The team compares an onboard timestamp
+with a reference
+
+12
+00:00:49.460 --> 00:00:52.799
+and records how the difference changes
+between contacts.
+
+13
+00:00:54.561 --> 00:00:59.066
+This is part of the job for a timing
+engineer. What would you test next?
