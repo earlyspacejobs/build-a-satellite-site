@@ -1,3 +1,4 @@
+const episodeVideos = {1: 'KGZv1DkXOho'}
 let links={}
 try{links=JSON.parse(localStorage.satelliteVideos||'{}')||{}}catch{}
 function youtubeId(v){
@@ -12,9 +13,10 @@ function youtubeId(v){
  throw Error('Enter a YouTube video URL or an 11-character video ID.')
 }
 function sourceFor(e){
- const key=links[e.id]?e.id:'S'+e.s,id=links[key]
+ const single=links[e.id]||episodeVideos[e.id]
+ const id=single||links['S'+e.s]
  if(!/^[\w-]{11}$/.test(id||''))return null
- const season=key!==e.id
+ const season=!single
  return {id,season,t:season?(e.id-[0,1,9,20,101][e.s])*60:0}
 }
 function persist(updated){
@@ -49,7 +51,7 @@ function setup(){
  $('#one').onsubmit=e=>{e.preventDefault();try{persist({...links,[$('#pick').value]:youtubeId($('#single').value)});summaryCount();statusMsg($('#pick').value+' updated. '+($('#pick').value.startsWith('J')?'Open Jobs to watch.':'Select Browse to watch.'))}catch(x){statusMsg(x.message,true)}}
  $('#export').onclick=()=>{
  const rows=[['Episode','WBS','Title','YouTube URL'],['S1','','Bus subsystems'],['S2','','Payload subsystems'],['S3','','Satellite Bus'],['S4','','Satellite Payload'],...episodes.map(e=>[e.id,e.w,e.title]),...careers.map(j=>[j.id,"",j.title])]
- for(const r of rows.slice(1)){const id=links[r[0]]||careerVideos[r[0]];r.push(id?'https://youtu.be/'+id:'')}
+ for(const r of rows.slice(1)){const id=links[r[0]]||episodeVideos[r[0]]||careerVideos[r[0]];r.push(id?'https://youtu.be/'+id:'')}
  const csv=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download='Satellite_YouTube_Links.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
  }
