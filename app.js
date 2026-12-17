@@ -17,9 +17,33 @@ function show(){
  all('[data-season]').forEach(b=>b.classList.toggle('active',season==b.dataset.season))
  all('[data-mode]').forEach(b=>b.classList.toggle('active',mode===b.dataset.mode))
  $('#count').textContent=data.length+(data.length===1?' episode':' episodes');$('h2').textContent=list?'My list':input.value.trim()?'Search results':'Episode library'
+ const full=$('#fullSeason')
+ full.hidden=page!=='browse'||!fullSeasonId(season)||!!input.value.trim()||select.value!==''
+ full.innerHTML=full.hidden?'':'<div class="row" style="margin-bottom:20px"><button class="primary" data-full="'+season+'">'+icon('play')+'Watch full Season '+season+'</button></div>'
  const results=$('#results');results.className=mode
  results.innerHTML=data.map(e=>`<article class="card"><button class="tile" data-play="${e.id}"><span class="thumb"><img loading="lazy" src="stills/${e.id}.jpg" alt=""><span class="tag">EP ${e.id}</span><span class="duration">${sourceFor(e)?icon("play"):""}1:00</span></span><span class="details"><span class="wbs">S${e.s} &nbsp;·&nbsp; ${groups[e.g].name}</span><strong>${e.title}</strong><small>WBS ${e.w} · ${e.name}</small></span></button><button class="mark" data-save="${e.id}"></button></article>`).join('')||`<div class="empty"><h3>${list&&!saved.size?'Your list is empty':'No matching episodes'}</h3><p>${list&&!saved.size?'Use the bookmark on an episode to save it here.':'Try a different WBS number or clear your filters.'}</p><button data-page="${list&&saved.size?'list':'browse'}">${list&&!saved.size?'Browse episodes':'Clear filters'}</button></div>`
  bookmarks()
+}
+function embedVideo(title,yt){
+  const f=document.createElement('iframe')
+  f.title=title;f.allowFullscreen=true;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+  f.referrerPolicy='strict-origin-when-cross-origin'
+  f.src='https://www.youtube-nocookie.com/embed/'+yt.id+'?playsinline=1&rel=0&autoplay=1'+(yt.season?'&start='+yt.t+'&end='+(yt.t+60):'')
+  player.append(f)
+}
+function openSeason(s){
+ const id=fullSeasonId(s)
+ if(!id)return
+ current=null
+ const list=episodes.filter(e=>e.s===s)
+ const title='Season '+s+' · '+(s===1?'Bus subsystems':s===2?'Payload subsystems':s===3?'Bus components':'Payload components')
+ $('#which').textContent='Full season'
+ player.replaceChildren()
+ embedVideo(title,{id})
+ $('#info').innerHTML='<h2>'+title+'</h2><p>Watch all '+list.length+' episodes in order.</p><div class="row"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+id+'">Watch on YouTube</a></div>'
+ history.replaceState(null,'','?season='+s)
+ if(!dialog.open)dialog.showModal()
+ dialog.scrollTop=0
 }
 function openEpisode(id){
  current=id;const e=match(id),next=queue[queue.indexOf(id)+1]
@@ -30,17 +54,13 @@ function openEpisode(id){
  const yt=sourceFor(e)
  player.replaceChildren()
  if(yt){
-  const f=document.createElement('iframe')
-  f.title=e.title;f.allowFullscreen=true;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
-  f.referrerPolicy='strict-origin-when-cross-origin'
-  f.src='https://www.youtube-nocookie.com/embed/'+yt.id+'?playsinline=1&rel=0&autoplay=1'+(yt.season?'&start='+yt.t+'&end='+(yt.t+60):'')
-  player.append(f)
+  embedVideo(e.title,yt)
  }else player.innerHTML='<img src="stills/'+id+'.jpg" alt=""><span>Episode preview · YouTube link pending</span>'
- $('#info').innerHTML=`<h2>${e.title}</h2><small>WBS ${e.w} · ${e.name}</small><p>${e.d}</p><section class="job-links"><h3>Related jobs</h3><small>Featured role · ${e.role}</small><div class="pills">${jobsFor(e).map(j=>`<a href="jobs.html#${j.id}">${j.title}</a>`).join('')}</div></section><div class="row">${next?'<button class="primary" data-next="'+next+'">'+icon('play')+'Next episode</button>':''}<button data-save="${id}"></button>${yt?'<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+yt.id+'&t='+yt.t+'s">Watch on YouTube</a>':'<button data-setup="'+id+'">Add YouTube link</button>'}</div>${related}<details><summary>Episode transcript</summary><div id="transcript">Loading transcript…</div></details>`
+ $('#info').innerHTML=`<h2>${e.title}</h2><small>WBS ${e.w} · ${e.name}</small><p>${e.d}</p><section class="job-links"><h3>Related jobs</h3><small>Featured role · ${e.role}</small><div class="pills">${jobsFor(e).map(j=>`<a href="jobs.html#${j.id}">${j.title}</a>`).join('')}</div></section><div class="row">${next?'<button class="primary" data-next="'+next+'">'+icon('play')+'Next episode</button>':''}<button data-save="${id}"></button>${yt?'<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+yt.id+'&t='+yt.t+'s">Watch on YouTube</a>':'<button data-setup="'+id+'">Add YouTube link</button>'}${fullSeasonId(e.s)?'<button data-full="'+e.s+'">Watch full Season '+e.s+'</button>':''}</div>${related}<details><summary>Episode transcript</summary><div id="transcript">Loading transcript…</div></details>`
  fetch('cc/'+id+'.vtt').then(r=>{if(!r.ok)throw Error();return r.text()}).then(t=>{if(current===id)$('#transcript').textContent=t.split(/\r?\n/).filter(l=>l&&!/^\d+$/.test(l)&&!l.includes('-->')&&!l.startsWith('WEBVTT')).join(' ')}).catch(()=>{if(current===id)$('#transcript').textContent='Transcript unavailable.'})
  bookmarks();if(!dialog.open)dialog.showModal();dialog.scrollTop=0
 }
-dialog.onclose=()=>{player.replaceChildren();if(location.search.includes('episode='))history.replaceState(null,'',location.pathname)}
+dialog.onclose=()=>{player.replaceChildren();if(/[?&](episode|season)=/.test(location.search))history.replaceState(null,'',location.pathname)}
 $('#close').onclick=()=>dialog.close()
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button');if(!b)return;const d=b.dataset
@@ -54,6 +74,7 @@ document.addEventListener('click',ev=>{
  if(d.season){season=+d.season;options();show()}
  if(d.save){let id=+d.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.satSaved=JSON.stringify([...saved])}catch{}if(page==='list')show();else bookmarks()}
  if(d.play){queue=filtered().map(e=>e.id);if(!queue.includes(+d.play))queue=episodes.map(e=>e.id);openEpisode(+d.play)}
+ if(d.full)openSeason(+d.full)
  if(d.next)openEpisode(+d.next)
 })
 input.oninput=()=>{if(page==='downloads')page='browse';show();window.scrollTo(0,0)}
@@ -69,3 +90,5 @@ else if (match(Number(route.get('episode')))) {
  queue=episodes.map(e=>e.id)
  openEpisode(Number(route.get('episode')))
 }
+
+else if(fullSeasonId(Number(route.get('season')))){season=Number(route.get('season'));options();show();openSeason(season)}
