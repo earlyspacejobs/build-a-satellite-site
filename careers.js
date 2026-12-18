@@ -424,8 +424,345 @@ const careers = [
       ]
     ],
     "transcript": "Two satellite teams in Block Valley have booked the same lab for Tuesday morning. Who gets the room? Maya manages operations. She helps people, equipment, and time come together so teams can finish their work. A production planner might schedule an assembly. Maya looks across several teams to see where they compete for resources. Bolt brings the morning schedule. Both teams say their work is urgent, but only one needs the lab itself. At eight thirty, Maya asks each team what it needs. One is testing hardware. The other is reviewing yesterday's data. The review team needs a screen and a quiet room, so Maya finds a meeting space nearby. At lunch, she checks whether the change worked. Both teams started on time, and neither had to cancel. Before tomorrow's meeting, she adds a question to the booking form. What equipment do you actually need? You can start in operations before you manage anyone. Look for internships, analyst jobs, and coordinator positions. Business, economics, operations, and engineering are useful degree paths. Take courses in statistics and project management. Learn to summarize data in Excel and use SQL to answer questions about delays and workload. Practice running a short meeting where everyone leaves knowing who owns the next task and when it's due. For a student project, organize a club event. Track attendance, waiting time, and how many helpers you need. Afterward, ask the team what slowed them down. Change one thing at the next event and measure the difference. Space Job Finder listed business operations internships at SpaceX and a subcontracts business operations internship at JPL. Hadrian listed a strategy and operations associate role. These are starting points for learning how to lead a team."
+  },
+  {
+    "id": "J13",
+    "title": "RF, Antennas and Communications",
+    "story": "Why is the satellite losing its connection to Earth?",
+    "summary": "Trace a weak signal from the antenna to the ground receiver and calculate how much signal the link can afford to lose.",
+    "study": "Electrical engineering, telecommunications",
+    "skills": "Link budgets, antenna patterns, spectrum analysis",
+    "still": 14,
+    "related": [
+      2,
+      25,
+      23
+    ],
+    "posts": [],
+    "batch": 1
+  },
+  {
+    "id": "J14",
+    "title": "Guidance, Navigation and Control",
+    "story": "How does a satellite know where to point?",
+    "summary": "Combine sensor readings to estimate orientation and command reaction wheels to aim the spacecraft.",
+    "study": "Aerospace engineering, controls, applied mathematics",
+    "skills": "Feedback control, coordinate frames, estimation",
+    "still": 5,
+    "related": [
+      21,
+      23,
+      1
+    ],
+    "posts": [],
+    "batch": 1
+  },
+  {
+    "id": "J15",
+    "title": "Thermal Engineering and Cryogenics",
+    "story": "How do we keep a spacecraft from overheating?",
+    "summary": "Model heat flow and test how insulation, radiators and coolers protect sensitive instruments.",
+    "study": "Mechanical engineering, applied physics",
+    "skills": "Heat transfer, thermal modeling, vacuum testing",
+    "still": 3,
+    "related": [
+      4,
+      17,
+      19
+    ],
+    "posts": [],
+    "batch": 1
+  },
+  {
+    "id": "J16",
+    "title": "Space Power and Energy Storage",
+    "story": "What happens when the satellite enters Earth's shadow?",
+    "summary": "Size solar arrays and batteries to keep essential equipment running through an eclipse.",
+    "study": "Electrical engineering, energy systems",
+    "skills": "Power budgets, battery testing, circuit analysis",
+    "still": 4,
+    "related": [
+      2,
+      15,
+      27
+    ],
+    "posts": [],
+    "batch": 1
+  },
+  {
+    "id": "J17",
+    "title": "Optics and Optomechanics",
+    "story": "Why is the satellite camera producing blurry images?",
+    "summary": "Align lenses and mirrors and measure how vibration and temperature affect focus.",
+    "study": "Optical engineering, physics, mechanical engineering",
+    "skills": "Optical alignment, tolerancing, image testing",
+    "still": 16,
+    "related": [
+      18,
+      15,
+      24
+    ],
+    "posts": [],
+    "batch": 1
+  },
+  {
+    "id": "J18",
+    "title": "Remote Sensing",
+    "story": "Can a satellite detect flooding from space?",
+    "summary": "Compare satellite images taken before and after a storm to map where water has spread.",
+    "study": "Earth science, geography, geospatial engineering",
+    "skills": "GIS, image processing, change detection",
+    "still": 17,
+    "related": [
+      17,
+      22,
+      33
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J19",
+    "title": "Test Equipment and Instrumentation",
+    "story": "How do we know the laboratory measurements are correct?",
+    "summary": "Choose sensors, calibrate instruments and estimate the uncertainty in a test result.",
+    "study": "Electrical engineering, physics, instrumentation technology",
+    "skills": "Calibration, data acquisition, uncertainty analysis",
+    "still": 32,
+    "related": [
+      3,
+      9,
+      26
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J20",
+    "title": "Program Management and Technical Leadership",
+    "story": "Two engineering teams have competing priorities and one deadline.",
+    "summary": "Work with team leads to resolve schedule conflicts and explain what each choice means for cost and mission performance.",
+    "study": "Engineering, project management, business",
+    "skills": "Scheduling, risk assessment, technical communication",
+    "still": 22,
+    "related": [
+      5,
+      8,
+      31
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J21",
+    "title": "Mission Design and Orbital Analysis",
+    "story": "Which orbit will let us photograph Block Valley every day?",
+    "summary": "Compare ground tracks, revisit times and fuel needs to choose an orbit for the mission.",
+    "study": "Aerospace engineering, physics, applied mathematics",
+    "skills": "Orbital mechanics, trajectory analysis, Python",
+    "still": 6,
+    "related": [
+      14,
+      25,
+      29
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J22",
+    "title": "Space Science and Research",
+    "story": "What can satellites teach us about the Sun?",
+    "summary": "Turn a research question into an observation plan, then compare instrument data with a prediction.",
+    "study": "Astronomy, physics, planetary science",
+    "skills": "Experiment design, statistics, scientific programming",
+    "still": 59,
+    "related": [
+      18,
+      23,
+      33
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J23",
+    "title": "Sensors and Timing",
+    "story": "Why must satellite measurements happen at precisely the right time?",
+    "summary": "Calibrate sensors and synchronize clocks so measurements from different instruments line up.",
+    "study": "Electrical engineering, physics, instrumentation",
+    "skills": "Time synchronization, signal processing, calibration",
+    "still": 57,
+    "related": [
+      14,
+      19,
+      28
+    ],
+    "posts": [],
+    "batch": 2
+  },
+  {
+    "id": "J24",
+    "title": "Structures and Mechanisms",
+    "story": "How does a satellite survive launch and unfold in orbit?",
+    "summary": "Design load-bearing frames, hinges and release mechanisms, then test how they deploy after vibration.",
+    "study": "Mechanical engineering, aerospace engineering",
+    "skills": "CAD, structural analysis, vibration testing",
+    "still": 27,
+    "related": [
+      4,
+      6,
+      3
+    ],
+    "posts": [],
+    "batch": 3
+  },
+  {
+    "id": "J25",
+    "title": "Satellite Operations",
+    "story": "What does a satellite operator do during a typical shift?",
+    "summary": "Review telemetry, prepare commands and coordinate ground contacts with the next shift.",
+    "study": "Aerospace engineering, space operations, engineering technology",
+    "skills": "Telemetry analysis, procedure writing, shift handovers",
+    "still": 7,
+    "related": [
+      13,
+      21,
+      26
+    ],
+    "posts": [],
+    "batch": 3
+  },
+  {
+    "id": "J26",
+    "title": "Ground Systems and Support Equipment",
+    "story": "How do engineers support a spacecraft before launch?",
+    "summary": "Build the equipment that powers, handles and checks a spacecraft while it is on the ground.",
+    "study": "Electrical or mechanical engineering, engineering technology",
+    "skills": "Interface testing, troubleshooting, equipment design",
+    "still": 23,
+    "related": [
+      19,
+      3,
+      9
+    ],
+    "posts": [],
+    "batch": 3
+  },
+  {
+    "id": "J27",
+    "title": "Wiring and Electromechanical Engineering",
+    "story": "How do thousands of connections work together?",
+    "summary": "Route harnesses, select connectors and verify that every wire reaches its intended destination.",
+    "study": "Electrical engineering, mechatronics, electronics technology",
+    "skills": "Wiring diagrams, harness design, continuity testing",
+    "still": 51,
+    "related": [
+      2,
+      6,
+      28
+    ],
+    "posts": [],
+    "batch": 3
+  },
+  {
+    "id": "J28",
+    "title": "Avionics and Computing Hardware",
+    "story": "What makes a spacecraft computer different?",
+    "summary": "Design processor boards and test how flight computers recover from interruptions and hardware faults.",
+    "study": "Computer engineering, electrical engineering",
+    "skills": "Digital logic, board testing, embedded systems",
+    "still": 68,
+    "related": [
+      1,
+      2,
+      27
+    ],
+    "posts": [],
+    "batch": 3
+  },
+  {
+    "id": "J29",
+    "title": "Modeling and Simulation",
+    "story": "Can we fly a satellite before building it?",
+    "summary": "Build a virtual spacecraft and compare simulated behavior with test measurements.",
+    "study": "Applied mathematics, engineering, computer science",
+    "skills": "Numerical methods, Python, model validation",
+    "still": 72,
+    "related": [
+      14,
+      21,
+      5
+    ],
+    "posts": [],
+    "batch": 4
+  },
+  {
+    "id": "J30",
+    "title": "Cybersecurity",
+    "story": "How do engineers protect satellite information?",
+    "summary": "Review who can access mission systems, monitor activity and test recovery procedures.",
+    "study": "Cybersecurity, computer science, information systems",
+    "skills": "Access control, log analysis, incident response",
+    "still": 94,
+    "related": [
+      1,
+      25,
+      33
+    ],
+    "posts": [],
+    "batch": 4
+  },
+  {
+    "id": "J31",
+    "title": "Configuration Management",
+    "story": "Which version of the spacecraft design is correct?",
+    "summary": "Track approved changes and check that drawings, software and test records match the hardware.",
+    "study": "Systems engineering, information management, engineering technology",
+    "skills": "Version control, change reviews, traceability",
+    "still": 29,
+    "related": [
+      5,
+      20,
+      3
+    ],
+    "posts": [],
+    "batch": 4
+  },
+  {
+    "id": "J32",
+    "title": "Space History",
+    "story": "What can today's engineers learn from earlier missions?",
+    "summary": "Compare mission reports, flight records and firsthand accounts to explain how earlier design decisions played out.",
+    "study": "History, archival studies, history of science",
+    "skills": "Source evaluation, archival research, writing",
+    "still": 76,
+    "related": [
+      22,
+      20,
+      21
+    ],
+    "posts": [],
+    "batch": 4
+  },
+  {
+    "id": "J33",
+    "title": "Data Systems",
+    "story": "How does satellite data become useful information?",
+    "summary": "Build pipelines that validate observations, preserve metadata and deliver usable products to analysts.",
+    "study": "Computer science, data engineering, information systems",
+    "skills": "SQL, Python, data quality checks",
+    "still": 95,
+    "related": [
+      1,
+      18,
+      30
+    ],
+    "posts": [],
+    "batch": 4
   }
 ]
+const specialtyByName = new Map(careers.filter(j=>j.batch).map(j=>[j.title.toLowerCase(),j]))
 const roleMap = {
   "Systems engineer": [
     "=5",
@@ -1425,7 +1762,9 @@ const episodeJobs = {
 }
 function jobsFor(e) {
   const ids = episodeJobs[e.id] || roleMap[e.role][1]
-  return ids.map(n => careers[n - 1])
+  const specialty = specialtyByName.get(roleMap[e.role][0].toLowerCase())
+  const related = ids.map(n => careers[n - 1])
+  return specialty ? [specialty, ...related] : related
 }
 function careerSource(job) {
   const id = links[job.id] || careerVideos[job.id]
