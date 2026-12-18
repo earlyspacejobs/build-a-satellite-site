@@ -17,12 +17,23 @@ function show(){
  all('[data-season]').forEach(b=>b.classList.toggle('active',season==b.dataset.season))
  all('[data-mode]').forEach(b=>b.classList.toggle('active',mode===b.dataset.mode))
  $('#count').textContent=data.length+(data.length===1?' episode':' episodes');$('h2').textContent=list?'My list':input.value.trim()?'Search results':'Episode library'
- const full=$('#fullSeason')
- full.hidden=page!=='browse'||!fullSeasonId(season)||!!input.value.trim()||select.value!==''
- full.innerHTML=full.hidden?'':'<div class="row" style="margin-bottom:20px"><button class="primary" data-full="'+season+'">'+icon('play')+'Watch full Season '+season+'</button></div>'
+ const includeSeasons=page==='browse'&&!input.value.trim()&&select.value===''
+ const seasonEnds=new Map()
+ if(includeSeasons){
+  for(const s of [1,2]){
+   const items=data.filter(e=>e.s===s)
+   if(items.length&&fullSeasonId(s))seasonEnds.set(items[items.length-1].id,items)
+  }
+ }
+ if(seasonEnds.size)$('#count').textContent+=' · '+seasonEnds.size+' full season'+(seasonEnds.size===1?'':'s')
  const results=$('#results');results.className=mode
- results.innerHTML=data.map(e=>`<article class="card"><button class="tile" data-play="${e.id}"><span class="thumb"><img loading="lazy" src="stills/${e.id}.jpg" alt=""><span class="tag">EP ${e.id}</span><span class="duration">${sourceFor(e)?icon("play"):""}1:00</span></span><span class="details"><span class="wbs">S${e.s} &nbsp;·&nbsp; ${groups[e.g].name}</span><strong>${e.title}</strong><small>WBS ${e.w} · ${e.name}</small></span></button><button class="mark" data-save="${e.id}"></button></article>`).join('')||`<div class="empty"><h3>${list&&!saved.size?'Your list is empty':'No matching episodes'}</h3><p>${list&&!saved.size?'Use the bookmark on an episode to save it here.':'Try a different WBS number or clear your filters.'}</p><button data-page="${list&&saved.size?'list':'browse'}">${list&&!saved.size?'Browse episodes':'Clear filters'}</button></div>`
+ results.innerHTML=data.map(e=>`<article class="card"><button class="tile" data-play="${e.id}"><span class="thumb"><img loading="lazy" src="stills/${e.id}.jpg" alt=""><span class="tag">EP ${e.id}</span><span class="duration">${sourceFor(e)?icon("play"):""}1:00</span></span><span class="details"><span class="wbs">S${e.s} &nbsp;·&nbsp; ${groups[e.g].name}</span><strong>${e.title}</strong><small>WBS ${e.w} · ${e.name}</small></span></button><button class="mark" data-save="${e.id}"></button></article>${seasonEnds.has(e.id)?seasonCard(seasonEnds.get(e.id)):""}`).join('')||`<div class="empty"><h3>${list&&!saved.size?'Your list is empty':'No matching episodes'}</h3><p>${list&&!saved.size?'Use the bookmark on an episode to save it here.':'Try a different WBS number or clear your filters.'}</p><button data-page="${list&&saved.size?'list':'browse'}">${list&&!saved.size?'Browse episodes':'Clear filters'}</button></div>`
  bookmarks()
+}
+function seasonCard(items){
+ const s=items[0].s
+ const label=s===1?'Bus subsystems':'Payload subsystems'
+ return `<article class="card"><a class="tile" href="?season=${s}" style="color:inherit;text-decoration:none"><span class="thumb"><img loading="lazy" src="stills/${s===1?4:16}.jpg" alt=""><span class="tag" style="background:#7fe6ff;color:#07101e">FULL SEASON</span><span class="duration">${icon('play')}${items.length}:00</span></span><span class="details"><span class="wbs">S${s} · ${label}</span><strong>Watch full Season ${s}</strong><small>All ${items.length} episodes · ${s===1?'Satellite bus':'Satellite payload'}</small></span></a></article>`
 }
 function embedVideo(title,yt){
   const f=document.createElement('iframe')

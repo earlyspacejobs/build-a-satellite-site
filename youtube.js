@@ -1,5 +1,5 @@
-const episodeVideos = {"1":"KGZv1DkXOho","2":"jg069ejsw48","3":"iyN-6B3ptM0","4":"5dyjjD9Aovk","5":"KJY625LSlJg","6":"TjLuw-758qQ","7":"SFuOoepc8AU","8":"pipn0hjJoFI"}
-const seasonVideos = {S1:'ZKQolYQbPWM'}
+const episodeVideos = {"1":"KGZv1DkXOho","2":"jg069ejsw48","3":"iyN-6B3ptM0","4":"5dyjjD9Aovk","5":"KJY625LSlJg","6":"TjLuw-758qQ","7":"SFuOoepc8AU","8":"pipn0hjJoFI","9":"zZd25qsyL9A","10":"_vl4z5y5aZ4","11":"0W_yFh6yNwI","12":"J_P8JY8pXZU","13":"nWViMC1IiX4","14":"zzHtgcncXMU","15":"lFNNbaTlh2Q"}
+const seasonVideos = {"S1":"ZKQolYQbPWM","S2":"mxxhe1Hg-ZY"}
 function fullSeasonId(s){
  const id=links['S'+s]||seasonVideos['S'+s]
  return /^[\w-]{11}$/.test(id||'')?id:null
