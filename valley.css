@@ -1,0 +1,60 @@
+@font-face{font-family:Inter;src:url(Inter_400Regular.ttf)}
+@font-face{font-family:Space;src:url(SpaceGrotesk_700Bold.ttf)}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sky:#79e9ff;--edge:#283c52;--ink:#081322;scroll-padding-top:18px}
+body{margin:auto;background:#060f1c;color:#f5f8ff;font:16px/1.65 Inter,system-ui}
+header,main,footer{width:min(1200px,92%);margin:auto}
+header,nav,.logo,.jump,.switch{display:flex;align-items:center;flex-wrap:wrap;gap:20px}
+header{justify-content:space-between;padding:18px 0}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+nav,.jump{font-size:14px;color:#ccdbed}
+.logo{font:21px Space;gap:8px}
+a:hover,[aria-current]{color:var(--sky)}
+:focus-visible{outline:3px solid #ffd479;outline-offset:3px}
+img{display:block;width:100%;object-fit:cover}
+.hero,.night{position:relative;isolation:isolate;display:flex;align-items:end;min-height:clamp(420px,43vw,580px);padding:clamp(24px,5vw,68px);overflow:hidden;border-radius:22px}
+.hero img,.night img,.hero:after,.night:after{position:absolute;inset:0;height:100%;z-index:-2}
+.hero:after,.night:after{content:"";z-index:-1;background:linear-gradient(0deg,#041022fa,transparent 78%),linear-gradient(90deg,#0814279c,transparent 75%)}
+h1,h2,h3{font-family:Space,system-ui;line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+h1{font-size:clamp(46px,7vw,92px)}
+h2{font-size:clamp(32px,4vw,52px);margin-bottom:22px}
+h3{font-size:clamp(23px,2.4vw,33px)}
+small{font:700 12px/1.5 monospace;letter-spacing:1.5px;color:var(--sky)}
+p{max-width:69ch;color:#bdcde1;margin:10px 0 22px}
+.hero p{font-size:clamp(16px,1.6vw,20px);color:#fff;max-width:55ch}
+.cta,.outline,.switch>*,.places button{display:inline-block;border:1px solid #38516d;background:#10223a;border-radius:10px;padding:10px 15px;font-size:14px}
+.cta,.switch [aria-pressed=true],.places [aria-pressed=true],.map [aria-pressed=true]{color:#06101d;background:var(--sky);border-color:var(--sky);font-weight:bold}
+.cta:hover,button:hover,.switch a:hover,.outline:hover{border-color:white;box-shadow:0 0 0 1px white}
+.cta:hover{color:#051220}
+.jump{padding:22px 0;justify-content:center;gap:12px 4vw}
+section[id],#crew+section{padding:clamp(34px,5vw,72px) 0;border-top:1px solid var(--edge)}
+.split,.panel,.tiles,.badges,.places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4vw,60px);align-items:center}
+.land,.map,.panel,.tiles a{overflow:hidden;border-radius:16px}
+.land{aspect-ratio:1.5}
+.facts{display:flex;justify-content:space-around;font:clamp(19px,2.2vw,31px) Space;text-align:center;margin-top:23px}
+.facts span{display:block;font:14px Inter;color:#a8bdd5;margin-top:6px}
+blockquote{color:#ffd085;font:24px Space;margin:20px 0}
+.switch,.places{gap:9px;margin:18px 0 24px}
+.panel,.tiles a{background:#101e30;border:1px solid var(--edge)}
+.panel{gap:0}
+.panel img{height:100%;min-height:325px;aspect-ratio:1.5}
+.panel div,.tiles div{padding:clamp(19px,3vw,42px)}
+.panel a,.tiles span,footer a{color:var(--sky)}
+.map{position:relative}
+.map button{position:absolute;transform:translate(-50%,-50%);background:#081727;color:white;border:2px solid white;border-radius:50%;width:38px;height:38px;box-shadow:0 3px 10px #0008;font:bold 17px Space}
+#place img{aspect-ratio:2.7;border-radius:14px}
+.places button{text-align:left;height:100%;padding:9px}
+.note,footer{color:#a9bdd4;font-size:13px}
+.tiles{gap:18px;align-items:stretch}
+.tiles img{aspect-ratio:2}
+.tiles a:hover{border-color:var(--sky)}
+.badges{grid-template-columns:repeat(3,1fr);text-align:center}
+.badges img{max-width:230px;margin:auto;border-radius:18px}
+.badges h3{font-size:21px}
+.night{min-height:330px}
+footer{padding:30px 0}
+@media(max-width:830px){.split,.panel,.tiles{grid-template-columns:1fr}.panel img{min-height:0}.badges{grid-template-columns:1fr}.badges img{max-width:165px}nav{gap:9px 16px}header{gap:12px}.hero{min-height:500px}.hero:after{background:linear-gradient(0deg,#061123 2%,#081120c9 49%,transparent 95%)}.switch>*{padding:8px 11px}.map button{width:30px;height:30px;font-size:14px}.outline{margin-top:7px}.jump{justify-content:start}}
+.panorama{position:absolute;top:18px;right:18px;padding:6px 12px;border-radius:24px;background:#051224cb;font-size:13px}
+details{margin-top:20px;background:#101e30;border-radius:12px;padding:16px 22px}
+summary{cursor:pointer;color:var(--sky)}
+section[id]{scroll-margin-top:12px}
