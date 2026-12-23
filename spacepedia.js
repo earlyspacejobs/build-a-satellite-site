@@ -34,7 +34,7 @@ const spaceInline = (() => {
   const norm = s=>s.toLowerCase().replace(/[^a-z0-9Δδ]+/g,' ').trim()
   terms.sort((a,b)=>a.name.localeCompare(b.name))
   for(const t of terms) {
-    t.search = norm([t.title,t.defn,t.topic,t.abbr.replace('&',''),t.refs.map(e=>'WBS '+e.w+' '+e.title).join(' ')].join(' '))
+    t.search = norm([t.title,otherNames[t.name],t.defn,t.topic,t.abbr.replace('&',''),t.refs.map(e=>'WBS '+e.w+' '+e.title).join(' ')].join(' '))
   }
   function render(){
     const q = el('q').value.trim(), query=norm(q).split(' ')
@@ -85,16 +85,57 @@ const spaceInline = (() => {
     const related=terms.filter(x=>x!==t&&x.topic===t.topic).sort((a,b)=>
       Number(b.ids.some(i=>t.ids.includes(i)))-Number(a.ids.some(i=>t.ids.includes(i)))).slice(0,5)
     const example=t.refs[0]
-    el('bodyText').innerHTML=`<div class="sp-tag">${t.topic}</div><h2 id="term-title">${t.title}</h2><p>${t.defn}</p>
-      <div class="sp-row"><button id="keep"></button><button id="copy">Copy link</button></div>
-      <h3>In the series</h3><p>${example.d}</p>
-      <div class="sp-refs">${t.refs.map(e=>{
+    const star=t.slug==='star-tracker'
+    const [question,...books]=fieldNotes[t.name]
+    const jobs=t.jobs.map(id=>careers.find(j=>j.id===id)).filter(Boolean)
+    const links=books.slice(0,2).map((n,i)=>{
+      const [name,url]=guideBooks[n]
+      const cited=star&&!i
+      return `<a class="paper" target="_blank" rel="noopener" href="${url}${cited?'#:~:text=5.2.5%20Star%20Trackers':books[2]===n?'#:~:text='+encodeURIComponent(t.name):''}"><small>[${i+1}] · ${cited?'Cited section 5.2.5 · Star Trackers':'Further reading'}</small><strong>${name} ↗</strong>${n<10?'State-of-the-Art of Small Spacecraft Technology · 2026':n===12?'USGS':url.includes('science.nasa')?'Basics of Space Flight':'Technical reference'}</a>`
+    }).join('')
+    const names=['Overview','Technical','Videos','Careers','References']
+    const relatedList=star?['Attitude','Attitude determination and control system','Gyroscope','Reaction wheel','Pointing accuracy','Sun sensor'].map(n=>terms.find(x=>x.name===n)).filter(Boolean):related
+    const chips=relatedList.map(x=>`<a href="#${x.slug}">${x.abbr||x.name}</a>`).join('')
+    const views=[
+      `<p class="lead">${t.defn} ${star?'<button class="cite" data-jump="4">[1]</button>':''}</p>
+      <article class="note"><span class="sp-tag">${star?'Why it matters':'In the series · '+example.title}</span><p>${star?'To photograph the river in Block Valley, the camera needs a precise direction. The tracker measures where the spacecraft faces. The control system uses that measurement to turn it.':example.d}</p></article>
+      ${star?'<h3>How it works</h3><ol class="steps"><li>Image the stars</li><li>Identify patterns</li><li>Match the catalog</li><li>Estimate attitude</li></ol>':''}
+      <h3>Related terms</h3><div class="sp-row">${chips}</div><h3>Sources</h3>${links}`,
+      `<h3>${star?'Stellar attitude determination':example.name}</h3><p>${star?'The sensor compares measured star directions with an onboard catalog to estimate orientation about three axes. Field of view, detector resolution and spacecraft rotation affect accuracy.':'<strong>'+t.name+'</strong> · '+t.defn}${star?'<button class="cite" data-jump="4">[1]</button>':''}</p>
+      <article class="note"><span class="sp-tag">Engineering question</span><p>${question}</p></article>
+      <h3>Connected concepts</h3>${relatedList.slice(0,2).map(x=>`<p><a href="#${x.slug}">${x.title}</a> · ${x.defn}</p>`).join("")}<h3>Engineering context</h3>${t.refs.filter(e=>t.ids.includes(e.id)).map(e=>`<details class="case" ${e===example?'open':''}><summary>WBS ${e.w} · ${e.name}</summary><p>${e.d}</p><a href="index.html?episode=${e.id}">${e.title} →</a></details>`).join('')}<div class="sp-row"><button data-jump="4">Explore references →</button></div>`,
+      `<h3>Build a Satellite</h3><div class="sp-refs">${t.refs.map(e=>{
         const sec=t.hits[e.id], src=sourceFor(e)
         const stamp=sec==null?'':' · Caption '+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')
         return `<div><a href="index.html?episode=${e.id}"><strong>${e.title} →</strong><small>Season ${e.s} · WBS ${e.w}${stamp}</small></a>${src?`<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${src.id}&amp;t=${src.t+(sec||0)}s">YouTube ↗</a>`:''}</div>`
       }).join('')}</div>
-      <h3>Related terms</h3><div class="sp-row">${related.map(x=>`<a href="#${x.slug}">${x.name}</a>`).join('')}</div>
-      <h3>Explore careers</h3><div class="sp-row">${t.jobs.map(id=>careers.find(j=>j.id===id)).map(j=>`<a href="jobs.html#${j.id}">${j.title} →</a>`).join('')}</div>`
+`,
+      `<h3>People behind the mission</h3>${jobs.map(j=>`<article class="note"><a href="jobs.html#${j.id}"><strong>${j.title} →</strong></a><p>${j.summary}</p>${j.study?'<small>Study</small> '+j.study:''}${j.skills?'<br><small>Skills</small> '+j.skills:''}</article>`).join('')}`,
+      `<h3>Reference library</h3><p>${star?'Section 5.2.5 explains the catalog match and the factors that affect accuracy.':'These publications provide background on the topic. The definition is written for Spacepedia.'}</p>${links}`
+    ]
+    el('bodyText').innerHTML=`<div class="sp-tag">${t.topic}</div><h2 id="term-title">${t.title}</h2>
+      ${otherNames[t.name]?'<small>Also called '+otherNames[t.name]+'</small>':''}
+      <div class="sp-row"><button id="keep"></button><button id="copy">Copy link</button></div>
+      <div class="guide-nav" role="tablist" aria-label="Explore this term">${names.map((n,i)=>`<button role="tab" id="tab${i}" aria-controls="guide-view">${n}</button>`).join('')}</div>
+      <section id="guide-view" tabindex="0" role="tabpanel"></section>`
+    const tabs=Array.from(dialog.querySelectorAll('[role=tab]'))
+    function show(i,focus=true){
+      tabs.forEach((btn,k)=>{btn.setAttribute('aria-selected',String(k===i));btn.tabIndex=k===i?0:-1})
+      const panel=el('guide-view')
+      panel.setAttribute('aria-labelledby','tab'+i)
+      panel.innerHTML=views[i]
+      panel.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>show(+btn.dataset.jump))
+      if(focus)tabs[i].focus({preventScroll:true})
+      dialog.scrollTop=0
+    }
+    tabs.forEach((btn,i)=>{
+      btn.onclick=()=>show(i)
+      btn.onkeydown=e=>{
+        const next={ArrowRight:(i+1)%5,ArrowLeft:(i+4)%5,Home:0,End:4}[e.key]
+        if(next!==undefined){e.preventDefault();show(next)}
+      }
+    })
+    show(0,false)
     const label=()=>el('keep').textContent=saved.has(t.slug)?'★ Saved · Remove':'☆ Save term'
     label()
     el('keep').onclick=()=>{
