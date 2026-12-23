@@ -67,7 +67,7 @@ function openEpisode(id){
  if(yt){
   embedVideo(e.title,yt)
  }else player.innerHTML='<img src="stills/'+id+'.jpg" alt=""><span>Episode preview · YouTube link pending</span>'
- $('#info').innerHTML=`<h2>${e.title}</h2><small>WBS ${e.w} · ${e.name}</small><p>${e.d}</p><section class="job-links"><h3>Related jobs</h3><small>Featured role · ${e.role}</small><div class="pills">${jobsFor(e).map(j=>`<a href="jobs.html#${j.id}">${j.title}</a>`).join('')}</div></section><div class="row">${next?'<button class="primary" data-next="'+next+'">'+icon('play')+'Next episode</button>':''}<button data-save="${id}"></button>${yt?'<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+yt.id+'&t='+yt.t+'s">Watch on YouTube</a>':'<button data-setup="'+id+'">Add YouTube link</button>'}${fullSeasonId(e.s)?'<button data-full="'+e.s+'">Watch full Season '+e.s+'</button>':''}</div>${related}<details><summary>Episode transcript</summary><div id="transcript">Loading transcript…</div></details>`
+ $('#info').innerHTML=`<h2>${e.title}</h2><small>WBS ${e.w} · ${e.name}</small><p>${e.d}</p>${typeof spaceInline==='function'?spaceInline(id):''}<section class="job-links"><h3>Related jobs</h3><small>Featured role · ${e.role}</small><div class="pills">${jobsFor(e).map(j=>`<a href="jobs.html#${j.id}">${j.title}</a>`).join('')}</div></section><div class="row">${next?'<button class="primary" data-next="'+next+'">'+icon('play')+'Next episode</button>':''}<button data-save="${id}"></button>${yt?'<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+yt.id+'&t='+yt.t+'s">Watch on YouTube</a>':'<button data-setup="'+id+'">Add YouTube link</button>'}${fullSeasonId(e.s)?'<button data-full="'+e.s+'">Watch full Season '+e.s+'</button>':''}</div>${related}<details><summary>Episode transcript</summary><div id="transcript">Loading transcript…</div></details>`
  fetch('cc/'+id+'.vtt').then(r=>{if(!r.ok)throw Error();return r.text()}).then(t=>{if(current===id)$('#transcript').textContent=t.split(/\r?\n/).filter(l=>l&&!/^\d+$/.test(l)&&!l.includes('-->')&&!l.startsWith('WEBVTT')).join(' ')}).catch(()=>{if(current===id)$('#transcript').textContent='Transcript unavailable.'})
  bookmarks();if(!dialog.open)dialog.showModal();dialog.scrollTop=0
 }
@@ -103,3 +103,4 @@ else if (match(Number(route.get('episode')))) {
 }
 
 else if(fullSeasonId(Number(route.get('season')))){season=Number(route.get('season'));options();show();openSeason(season)}
+

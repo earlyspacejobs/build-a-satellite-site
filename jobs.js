@@ -34,7 +34,7 @@ function directory(missing) {
     <a class="${missing?'chosen':''}" href="#specialties">Specialties · ${families.size}</a></div>
     <div aria-live="polite" class="note">${missing?specialties.length+' specialties · '+new Set(specialties.flatMap(x=>x[1].map(e=>e.role))).size+' spotlight titles':results.length+' profiles · '+results.reduce((a,j)=>a+j.posts.length,0)+' example jobs'}</div>
     ${missing?specialties.map(([name,items])=>`<details class="specialty"><summary>${name} <small>${items.length} ${items.length===1?'episode':'episodes'}</small></summary>
-    <div class="pills"><a href="#${specialtyByName.get(name.toLowerCase()).id}">View career profile · ${specialtyByName.get(name.toLowerCase()).id}</a></div>
+    <div class="pills"><a href="#${specialtyByName.get(name.toLowerCase()).id}">View career profile · ${specialtyByName.get(name.toLowerCase()).id}</a><a href="spacepedia.html?career=${specialtyByName.get(name.toLowerCase()).id}">Explore terms →</a></div>
     <p>${[...new Set(items.map(e=>e.role))].join(' · ')}</p><div class="episode-list">${episodeList(items)}</div></details>`).join(''):'<div class="career-grid">'+results.map(card).join('')+'</div>'}
     ${(missing?specialties:results).length?'':'<p>No matches. <button id="reset">Clear search</button></p>'}`
   const reset = document.querySelector('#reset')
@@ -51,6 +51,7 @@ function profile(j) {
     <div class="profile"><h2>What you’ll do</h2><p>${j.summary}</p>
     <h3>Education paths</h3><p>${j.study}</p><h3>Skills to practice</h3><p>${j.skills}</p>
     <div class="row">${id?`<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube</a>`:`<a href="index.html?setup=${j.id}">Add YouTube link</a>`}</div></div></div>
+    ${typeof spaceInline==='function'?spaceInline(j.id):''}
     ${j.transcript?`<details><summary>Read the career video transcript</summary><p>${escapeText(j.transcript)}</p></details>`:''}
     ${j.posts.length?`<h2>Example jobs</h2><p class="note">Space Job Finder · December 13, 2026. Check the employer’s page for availability and qualifications.</p>
     <div class="openings">${j.posts.map(([company,t,url])=>`<a href="${escapeText(url)}" target="_blank" rel="noopener noreferrer"><small>${escapeText(company)}</small><strong>${escapeText(t)}</strong></a>`).join('')}</div>`:''}
@@ -74,3 +75,4 @@ search.oninput=()=>{
 }
 addEventListener('hashchange',()=>{search.value='';route()})
 route()
+
