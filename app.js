@@ -12,8 +12,13 @@ return episodes.filter(e=>(page!='list'||saved.has(e.id))&&(!season||e.s===seaso
 const banners = {4:'power.jpg', 6:'orbit.jpg', 7:'radio.jpg', 56:'hero.png'}
 const featured = pickFeature(episodes.filter(e => banners[e.id]), 'bas.episode', e => e.id)
 const hero = $('#hero')
-hero.style.setProperty('--banner', 'url(' + banners[featured.id] + ')')
-hero.classList.toggle('wide-art', featured.id !== 56)
+const artwork = pickFeature(
+  ['art-' + featured.id + '-0.jpg', 'art-' + featured.id + '-1.jpg', banners[featured.id]],
+  'bas.art.' + featured.id, file => file
+)
+hero.style.setProperty('--banner', 'url(' + artwork + ')')
+hero.classList.toggle('scene', artwork !== banners[featured.id])
+hero.classList.toggle('wide-art', artwork === banners[featured.id] && featured.id !== 56)
 $('#hero h1').textContent = featured.title
 $('#hero .meta').innerHTML = 'Season ' + featured.s + ' <em></em> Episode ' + featured.id + ' <em></em> 1 min'
 $('#hero p').textContent = featured.d

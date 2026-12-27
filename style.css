@@ -20,3 +20,14 @@ footer{padding:28px var(--pad);color:#93a3b9;font-size:.86rem;border-top:1px sol
 #hero.wide-art{background-position:center,center,30% center;background-repeat:no-repeat}
 @media(max-width:1050px){#hero.wide-art{background-position:center,center,39% center}}
 @media(max-width:640px){#hero.wide-art{background-position:center,center,50% top;background-size:auto,auto,auto 48vw}}
+
+#hero.scene{background:linear-gradient(0deg,var(--ink),transparent 20%),linear-gradient(90deg,var(--ink) 42%,transparent 66%),var(--banner) right center/58% auto no-repeat var(--ink)}
+#hero.scene .copy{max-width:45vw}
+@media(max-width:1050px){
+  #hero.scene{background:linear-gradient(0deg,var(--ink),transparent 20%),linear-gradient(90deg,var(--ink) 36%,transparent 70%),var(--banner) right center/64% auto no-repeat var(--ink)}
+  #hero.scene .copy{max-width:46vw}
+}
+@media(max-width:850px){
+  #hero.scene{background:linear-gradient(180deg,transparent 42vw,var(--ink) 66vw),var(--banner) center top/100% auto no-repeat var(--ink);padding-top:57vw}
+  #hero.scene .copy,#hero.scene p{max-width:100%}
+}
