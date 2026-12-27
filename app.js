@@ -9,8 +9,19 @@ function options(){select.innerHTML='<option value="">All subsystems</option>'+[
 function bookmarks(){all('[data-save]').forEach(b=>{const id=+b.dataset.save,yes=saved.has(id);b.setAttribute('aria-pressed',yes);b.setAttribute('aria-label',(yes?'Remove from my list · ':'Add to my list · ')+match(id).title);b.innerHTML=icon('save',yes)+(b.classList.contains('mark')?'':yes?'In my list':'My list')})}
 function filtered(){let words=input.value.trim().toLowerCase().replace(/^wbs\s*/,'').split(/\s+/)
 return episodes.filter(e=>(page!='list'||saved.has(e.id))&&(!season||e.s===season)&&(select.value===''||e.g==select.value)&&words.every(w=>[e.title,e.w,e.name,e.role,...jobsFor(e).map(j=>j.title),e.id,groups[e.g].name,e.s%2?'satellite bus':'satellite payload',e.s<3?'subsystems level 4':'components level 5','episode '+e.id,'season '+e.s].join(' ').toLowerCase().includes(w)))}
+const banners = {4:'power.jpg', 6:'orbit.jpg', 7:'radio.jpg', 56:'hero.png'}
+const featured = pickFeature(episodes.filter(e => banners[e.id]), 'bas.episode', e => e.id)
+const hero = $('#hero')
+hero.style.setProperty('--banner', 'url(' + banners[featured.id] + ')')
+hero.classList.toggle('wide-art', featured.id !== 56)
+$('#hero h1').textContent = featured.title
+$('#hero .meta').innerHTML = 'Season ' + featured.s + ' <em></em> Episode ' + featured.id + ' <em></em> 1 min'
+$('#hero p').textContent = featured.d
+$('#hero [data-play]').dataset.play = featured.id
+$('#hero [data-save]').dataset.save = featured.id
+
 function show(){
- $('[data-play="56"]').innerHTML=icon('play')+(sourceFor(match(56))?'Play episode':'View episode')
+ $('#hero [data-play]').innerHTML=icon('play')+(sourceFor(featured)?'Play episode':'View episode')
  const data=filtered(),list=page==='list',dl=page==='downloads'
  $('#hero').hidden=page!='browse'||!!input.value.trim()||!!season||select.value!=='';document.body.classList.toggle('without',$('#hero').hidden);$('#library').hidden=dl;$('#downloads').hidden=!dl
  all('nav button').forEach(b=>b.classList.toggle('active',page===b.dataset.page))
